@@ -105,3 +105,129 @@
   transform: translateY(-2px);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+  .result-content {
+    padding: 30px 20px;
+  }
+
+  .result-title {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+
+  .percentile-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  .percentile-card {
+    padding: 25px;
+  }
+
+  .percentile-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .percentile-value {
+    font-size: 2.5rem;
+  }
+
+  .percentile-desc {
+    font-size: 0.95rem;
+  }
+
+  .stats-section {
+    padding: 18px;
+  }
+
+  .stats-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .stats-section p {
+    font-size: 1rem;
+  }
+
+  .chart-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .chart-container {
+    padding: 18px;
+  }
+
+  .chart-container h3 {
+    font-size: 1.1rem;
+  }
+
+  .reset-button {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .result-content {
+    padding: 25px 15px;
+    border-radius: 15px;
+  }
+
+  .result-title {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+  }
+
+  .percentile-card {
+    padding: 20px;
+  }
+
+  .percentile-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .percentile-value {
+    font-size: 2.2rem;
+  }
+
+  .percentile-desc {
+    font-size: 0.9rem;
+  }
+
+  .stats-section {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .stats-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .stats-section p {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+  }
+
+  .chart-section {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .chart-container {
+    padding: 15px;
+  }
+
+  .chart-container h3 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+
+  .reset-button {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}

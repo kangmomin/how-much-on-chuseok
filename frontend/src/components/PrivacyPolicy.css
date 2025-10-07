@@ -1,0 +1,165 @@
+.privacy-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.privacy-content {
+  background: white;
+  color: #333;
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.privacy-content h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #667eea;
+  text-align: center;
+}
+
+.privacy-content section {
+  margin-bottom: 25px;
+}
+
+.privacy-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #667eea;
+}
+
+.privacy-content p {
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.privacy-content ul {
+  margin-left: 20px;
+  line-height: 1.8;
+}
+
+.privacy-content li {
+  margin-bottom: 8px;
+}
+
+.close-button {
+  width: 100%;
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.close-button:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+  .privacy-overlay {
+    padding: 15px;
+  }
+
+  .privacy-content {
+    padding: 30px 25px;
+    max-height: 85vh;
+  }
+
+  .privacy-content h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+  }
+
+  .privacy-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .privacy-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .privacy-content ul {
+    margin-left: 18px;
+    line-height: 1.7;
+  }
+
+  .privacy-content li {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+  }
+
+  .close-button {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-overlay {
+    padding: 10px;
+  }
+
+  .privacy-content {
+    padding: 25px 20px;
+    max-height: 90vh;
+    border-radius: 12px;
+  }
+
+  .privacy-content h2 {
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+  }
+
+  .privacy-content section {
+    margin-bottom: 20px;
+  }
+
+  .privacy-content h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .privacy-content p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .privacy-content ul {
+    margin-left: 15px;
+    line-height: 1.6;
+  }
+
+  .privacy-content li {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+  }
+
+  .close-button {
+    padding: 10px;
+    font-size: 0.95rem;
+    margin-top: 15px;
+  }
+}

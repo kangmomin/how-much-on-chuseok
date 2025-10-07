@@ -1,1 +1,23 @@
-*/node_modules/
+# 환경 변수
+.env
+
+# Node modules
+node_modules/
+
+# 빌드 결과
+frontend/dist/
+backend/dist/
+
+# DB 파일 (선택사항 - 필요시 주석 해제)
+# backend/allowance.db
+
+# 로그
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+how much on chuseok.pem
+build-and-push.bat
+build-and-push.sh

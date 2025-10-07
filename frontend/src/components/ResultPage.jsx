@@ -9,9 +9,21 @@ function ResultPage({ data, onReset }) {
 
   const { percentiles, distributions, stats } = data;
 
+  // 금액을 한국 단위로 변환하는 함수
+  const formatKoreanAmount = (amount) => {
+    if (amount >= 100000000) {
+      return `${(amount / 100000000).toFixed(1)}억`;
+    } else if (amount >= 10000) {
+      return `${(amount / 10000).toFixed(0)}만`;
+    } else if (amount >= 1000) {
+      return `${(amount / 1000).toFixed(0)}천`;
+    }
+    return `${amount}`;
+  };
+
   // 금액 분포 차트 데이터
   const amountChartData = {
-    labels: distributions.amount.map(d => `${(d.range_start / 1000).toFixed(0)}k`),
+    labels: distributions.amount.map(d => formatKoreanAmount(d.range_start)),
     datasets: [{
       label: '인원 수',
       data: distributions.amount.map(d => d.count),

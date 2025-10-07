@@ -14,15 +14,23 @@ function App() {
 
   const handleSubmit = async (amount, age) => {
     try {
-      const response = await fetch('http://localhost:3001/api/allowance', {
+      const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+      const response = await fetch(`${apiUrl}/api/allowance`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
+        credentials: 'include', // 쿠키 포함
         body: JSON.stringify({ amount, age }),
       });
 
       const data = await response.json();
+
+      if (!response.ok) {
+        alert(data.error || '오류가 발생했습니다.');
+        return;
+      }
+
       setResult(data);
       setStep('result');
     } catch (error) {
